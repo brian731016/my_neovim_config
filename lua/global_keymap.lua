@@ -1,0 +1,10 @@
+-- switch between insert mode and normal mode
+vim.keymap.set("i","jj","<ESC>")
+vim.keymap.set("i","jf","<ESC>")
+
+-- switch between windows
+vim.keymap.set("n","<C-h>","<C-w>h")
+vim.keymap.set("n","<C-j>","<C-w>j")
+vim.keymap.set("n","<C-k>","<C-w>k")
+vim.keymap.set("n","<C-l>","<C-w>l")
+

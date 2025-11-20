@@ -20,6 +20,7 @@ vim.g.maplocalleader = "\\"
 require("essentials")
 require("global_keymap")
 require("run_code")
+require("spell")
 
 -- vim.cmd.colorscheme("habamax")
 
@@ -31,7 +32,9 @@ require("lazy").setup({
   },
   -- Configure any other settings here. See the documentation for more details.
   -- automatically check for plugin updates
-  checker = { enabled = true },
+  -- checker = {
+  --   enabled = true,
+  -- },
 })
 
 require("code_folding")
